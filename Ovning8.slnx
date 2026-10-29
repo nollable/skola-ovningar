@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Övning8aInterface/" />
+  <Folder Name="/Övning8aInterface/Övning8Interface/">
+    <Project Path="Övning8aInterface/Övning8Interface/Övning8aInterface.csproj" />
+  </Folder>
+  <Folder Name="/Övning8bInterface/">
+    <Project Path="Övning8bInterface/Övning8bInterface/Övning8bInterface.csproj" />
+  </Folder>
+</Solution>
