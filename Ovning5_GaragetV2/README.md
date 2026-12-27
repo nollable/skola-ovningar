@@ -16,7 +16,7 @@
 
 En konsolapplikation som simulerar ett parkeringsgarage: parkera, hämta ut, lista och sök bland bilar, motorcyklar, bussar, båtar och flygplan. Det är övning 5 i .NET-utbildningen hos Lexicon.
 
-Det här är version 2. Arrayerna är utbytta mot `List`, och eftersom koden redan var byggd för att kunna refaktoreras gick bytet smidigt. Generics kommer i version 3. Version 1 finns i [GaragetV1](https://github.com/nollable/GaragetV1).
+Det här är version 2. Arrayerna är utbytta mot `List`, och eftersom koden redan var byggd för att kunna refaktoreras gick bytet smidigt. Generics kommer i version 3. Version 1 finns i [GaragetV1](../Ovning5_GaragetV1).
 
 <details>
 <summary><b>Innehåll</b></summary>
@@ -72,8 +72,8 @@ Ingen databas och inga externa paket i själva programmet. Allt ligger i minnet.
 **Krav:** [.NET 10 SDK](https://dotnet.microsoft.com/download).
 
 ```bash
-git clone https://github.com/nollable/GaragetV2.git
-cd GaragetV2
+git clone https://github.com/nollable/skola-ovningar.git
+cd skola-ovningar/Ovning5_GaragetV2
 dotnet run --project Ovning_5_Garaget
 ```
 

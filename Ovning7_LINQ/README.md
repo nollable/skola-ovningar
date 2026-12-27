@@ -34,7 +34,7 @@ MenuMall/
 ## Kom igång
 
 ```bash
-git clone https://github.com/irlmonster/Ovning7LINQ.git
-cd Ovning7LINQ
+git clone https://github.com/nollable/skola-ovningar.git
+cd skola-ovningar/Ovning7_LINQ
 dotnet run --project MenuMall
 ```

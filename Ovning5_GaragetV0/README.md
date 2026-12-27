@@ -36,8 +36,8 @@ Garaget/
 ## Kom igång
 
 ```bash
-git clone https://github.com/irlmonster/Garaget.git
-cd Garaget
+git clone https://github.com/nollable/skola-ovningar.git
+cd skola-ovningar/Ovning5_GaragetV0
 dotnet run --project Ovning_5_Garaget
 ```
 
